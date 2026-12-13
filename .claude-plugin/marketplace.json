@@ -7,18 +7,31 @@
   },
   "metadata": {
     "description": "Telecom-Experts (טלקום אקספרט) — official Claude plugin marketplace for B2B telecom tools",
-    "version": "0.1.0"
+    "version": "1.0.0"
   },
   "plugins": [
     {
       "name": "telecom-experts",
       "source": "./plugins/telecom-experts",
-      "description": "Telecom-Experts toolkit for Claude. Name reserved — skills coming soon.",
-      "version": "0.1.0",
-      "author": { "name": "Telecom-Experts", "url": "https://teleco.co.il" },
+      "description": "Hebrew B2B toolkit by Telecom-Experts: write business content in Hebrew that reads like a human expert (not AI), and review telecom quotes, invoices, contracts and SLAs for Israeli businesses.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Telecom-Experts",
+        "url": "https://teleco.co.il"
+      },
       "homepage": "https://teleco.co.il",
       "category": "productivity",
-      "keywords": ["telecom", "b2b", "hebrew", "teleco"]
+      "keywords": [
+        "telecom",
+        "b2b",
+        "hebrew",
+        "israel",
+        "content",
+        "seo",
+        "procurement",
+        "sla",
+        "pbx"
+      ]
     }
   ]
 }
