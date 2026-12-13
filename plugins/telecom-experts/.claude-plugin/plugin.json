@@ -1,0 +1,9 @@
+{
+  "name": "telecom-experts",
+  "version": "0.1.0",
+  "description": "Telecom-Experts toolkit for Claude. Name reserved — skills coming soon.",
+  "author": { "name": "Telecom-Experts", "url": "https://teleco.co.il" },
+  "homepage": "https://teleco.co.il",
+  "license": "MIT",
+  "keywords": ["telecom", "b2b", "hebrew", "teleco"]
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "telecom-experts",
+  "owner": {
+    "name": "Telecom-Experts",
+    "url": "https://teleco.co.il"
+  },
+  "metadata": {
+    "description": "Telecom-Experts (טלקום אקספרט) — official Claude plugin marketplace for B2B telecom tools",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "telecom-experts",
+      "source": "./plugins/telecom-experts",
+      "description": "Telecom-Experts toolkit for Claude. Name reserved — skills coming soon.",
+      "version": "0.1.0",
+      "author": { "name": "Telecom-Experts", "url": "https://teleco.co.il" },
+      "homepage": "https://teleco.co.il",
+      "category": "productivity",
+      "keywords": ["telecom", "b2b", "hebrew", "teleco"]
+    }
+  ]
+}
